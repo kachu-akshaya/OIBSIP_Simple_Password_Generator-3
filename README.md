@@ -43,4 +43,7 @@ Include symbols? (y/n): n
 
 ### 4. Output:
 Generated password: aKf9DzQxYtPw
+<<<<<<< HEAD
 
+=======
+>>>>>>> 3dfd14adfc2536d8db0d6685d9af8c34fdc12a02
